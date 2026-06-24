@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .table,th,td{
+            padding: 10px !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid main-layout">
+       <div class="menu-bar bg-black" id="menu-bar">
+            <ul class="nav-items">
+                <li class="nav-link bg-success"><a class="text-white" href="#"><i id="home"
+                            class="fa-solid fa-house"></i>
+                        <h4>Easy<span class="text-dark">Admin</span></h4>
+                    </a></li>
+                <li class="nav-link menu-item"><a class="text-white" href="index.html"><i class="fa-solid fa-power-off"></i>
+                        <span>Dashboard</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="index.html">Dashboard</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item">
+                    <a class="text-white" href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Components</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#">Components</a></li>
+                        <li><a href="grid.html">Grids</a></li>
+                        <li><a href="widget.html">Widgets</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="forms.html"><i class="fa-solid fa-spell-check"></i>
+                        <span>Forms</span></a>
+                    <ul class="submenu">
+                        <li><a href="forms.html">Forms</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="tables.html"><i class="fa-solid fa-bars"></i>
+                        <span>Tables</span></a>
+                    <ul class="submenu">
+                        <li><a href="tables.html">Tables</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="#"><i class="fa-solid fa-envelope"></i>
+                        <span>MailBox</span></a>
+                    <ul class="submenu">
+                        <li><a href="#">MailBox</a></li>
+                        <li><a href="inbox.html">InBox</a></li>
+                        <li><a href="composemail.html">Compose Mail</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="basic-charts.html"><i class="fa-solid fa-indent"></i>
+                        <span>Menu Levels</span></a>
+                    <ul class="submenu">
+                        <li><a href="#">Menu Levels</a></li>
+                        <li><a href="basic-charts.html">Basic Charts</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="typography.html"><i class="fa-solid fa-pen"></i>
+                        <span>Typography</span></a>
+                    <ul class="submenu">
+                        <li><a href="typography.html">Typography</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-link menu-item"><a class="text-white" href="media.html"><i class="fa-solid fa-check-square"></i>
+                        <span>Media Css</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="media.html">Media Css</a></li>
+                    </ul>
+                </li>
+                <li class="nav-link menu-item"><a class="text-white" href="#"><i class="fa-solid fa-book"></i>
+                        <span>Pages</span></a>
+                    <ul class="submenu">
+                        <li><a href="#">Pages</a></li>
+                        <li><a href="sign-in.html">Sign In</a></li>
+                        <li><a href="sign-up.html">Sign Up</a></li>
+                        <li><a href="blank-page.html">Blank Pages</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div class="content-area">
+            <div class="navbar">
+                <div class="toggle-btn">
+                    <i class="fa-solid fa-bars" id="menu-toggle"></i>
+                    <div class="search-box">
+                        <span><i class="fa-solid fa-envelope" id="notification"></i></span>
+                        <span><i class="fa-regular fa-bell" id="notification-2"></i></span>
+                        <span><i class="fa-solid fa-bars-staggered" id="task"></i></span>
+                        <i class="fa-solid fa-magnifying-glass" id="search-icon"></i>
+                        <input type="text" placeholder="Enter Your Search Item" id="search-input"
+                            class="bg-info text-white">
+                    </div>
+                </div>
+                <div id="notification-menu">
+                    <div class="notification-item">
+                        <div class="notification-head bg-gradient p-1">
+                            <p class="m-0">You have notification</p>
+                        </div>
+                        <div class="notification-content bg-white p-3">
+                            <i class="fa-solid fa-user"></i>
+                            <div class="notification-text">
+                                <span>A dropdown menu is a toggleable</span>
+                            </div>
+                        </div>
+                        <div class="notification-content bg-white p-3">
+                            <i class="fa-solid fa-user"></i>
+                            <div class="notification-text">
+                                <span>A dropdown menu is a toggleable</span>
+                            </div>
+                        </div>
+                        <div class="notification-content bg-white p-3">
+                            <i class="fa-solid fa-user"></i>
+                            <div class="notification-text">
+                                <span>A dropdown menu is a toggleable</span>
+                            </div>
+                        </div>
+                        <div
+                            class="task-btn text-danger bg-gradient p-1 d-flex justify-content-center align-items-center">
+                            <p class="m-0">See All Messsages</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="task-menu">
+                    <div class="task-item">
+                        <div class="task-head bg-gradient p-1">
+                            <p class="m-0">You have tasks</p>
+                        </div>
+                        <div class="task-content bg-white p-3">
+                            <div>
+                                <div class="d-flex justify-content-between g-3">
+                                    <p>Database Update</p>
+                                    <p>40%</p>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width:40%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="task-btn text-danger bg-gradient p-1 d-flex justify-content-center align-items-center">
+                            <p class="m-0">See All Pending Tasks</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="profile">
+                    <button type="button" class="btn btn-danger p-1 rounded-0"><i
+                            class="fa-brands fa-facebook-f"></i>300k+
+                        Likes</button>
+                    <button type="button" class="btn btn-primary p-1 rounded-0"><i
+                            class="fa-brands fa-google-plus-g"></i> 500+
+                        Shares</button>
+                    <button type="button" class="btn btn-info p-1 text-white rounded-0 "><i
+                            class="fa-brands fa-twitter"></i> 500k+
+                        Tweets</button>
+                    <div class="dropdown">
+                        <button type="button" class="btn btn-primary dropdown-toggle p-1" data-bs-toggle="dropdown"
+                            id="profile">
+                            <i class="fa-solid fa-user"></i>
+                            <p class="text-danger">Admin</p>
+                            <p class="text-black">
+                                Administrator
+                            </p>
+                            <i class="fa-solid fa-angle-down text-info bg-light fw-bold"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="fa-solid fa-gear"></i>Setting</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fa-solid fa-circle-user"></i>Profile</a>
+                            </li>
+                            <li><a class="dropdown-item" href="#"><i class="fa-solid fa-sign-out-alt"></i>Logout</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="dashboard-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+
+                            <h3 class="mb-4">Basic Tables</h3>
+
+                            <!-- Table 1 -->
+                            <div class="card mb-4">
+                                <div class="card-body">
+
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead>
+                                                <tr>
+                                                    <th>#</th>
+                                                    <th>Column heading</th>
+                                                    <th>Column heading</th>
+                                                    <th>Column heading</th>
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+
+                                                <tr class="table-active">
+                                                    <th>1</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>2</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr class="table-success">
+                                                    <th>3</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>4</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr class="table-info">
+                                                    <th>5</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>6</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr class="table-warning">
+                                                    <th>7</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>8</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                                <tr class="table-danger">
+                                                    <th>9</th>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                    <td>Column content</td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Table 2 -->
+
+                            <div class="card mb-4">
+                                <div class="card-body">
+
+                                    <table class="table">
+                                        <thead>
+                                            <tr>
+                                                <th>#</th>
+                                                <th>First Name</th>
+                                                <th>Last Name</th>
+                                                <th>Username</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+
+                                            <tr>
+                                                <th>1</th>
+                                                <td>Mark</td>
+                                                <td>Otto</td>
+                                                <td>@mdo</td>
+                                            </tr>
+
+                                            <tr>
+                                                <th>2</th>
+                                                <td>Jacob</td>
+                                                <td>Thornton</td>
+                                                <td>@fat</td>
+                                            </tr>
+
+                                            <tr>
+                                                <th>3</th>
+                                                <td>Larry</td>
+                                                <td>the Bird</td>
+                                                <td>@twitter</td>
+                                            </tr>
+
+                                        </tbody>
+                                    </table>
+
+                                </div>
+                            </div>
+
+                            <!-- Warning Table -->
+
+                            <div class="card mb-4 border-warning">
+
+                                <div class="card-header p-2 bg-warning text-dark">
+                                    Warning Table
+                                </div>
+
+                                <div class="card-body p-0">
+
+                                    <table class="table table-striped mb-0">
+
+                                        <thead class="table-warning">
+                                            <tr>
+                                                <th>#</th>
+                                                <th>First Name</th>
+                                                <th>Last Name</th>
+                                                <th>Username</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+
+                                            <tr>
+                                                <td>1</td>
+                                                <td>Mark</td>
+                                                <td>Otto</td>
+                                                <td>@mdo</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>2</td>
+                                                <td>Jacob</td>
+                                                <td>Thornton</td>
+                                                <td>@fat</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>3</td>
+                                                <td>Larry</td>
+                                                <td>the Bird</td>
+                                                <td>@twitter</td>
+                                            </tr>
+
+                                        </tbody>
+
+                                    </table>
+
+                                </div>
+                            </div>
+
+                            <!-- Responsive Tables -->
+
+                            <div class="card">
+                                <div class="card-body">
+
+                                    <div class="table-responsive mb-4">
+
+                                        <table class="table">
+
+                                            <thead>
+                                                <tr>
+                                                    <th>#</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>1</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>2</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>3</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                    <div class="table-responsive">
+
+                                        <table class="table table-bordered">
+
+                                            <thead>
+                                                <tr>
+                                                    <th>#</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                    <th>Table heading</th>
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>1</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>2</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>3</th>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                    <td>Table cell</td>
+                                                </tr>
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="footer">
+                <p><span>© 2026 Easy Admin Dashboard</span></p>
+            </footer>
+        </div>
+    </div>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Jquery JS Bundle -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Chart.js Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,101 @@
+.weather-widget{
+width:300px;
+margin:40px auto;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TOP WEATHER */
+.weather-top{
+height:350px;
+background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover;
+/* position:relative; */
+color:white;
+text-align:center;
+}
+
+.weather-top::before{
+content:"";
+position:relative;
+inset:0;
+background:rgba(0,0,0,0.35);
+}
+
+.weather-content{
+position:relative;
+padding-top:80px;
+}
+
+.weather-content h1{
+font-size:60px;
+}
+
+.temp-box{
+position:absolute;
+right:30px;
+bottom:30px;
+text-align:right;
+}
+
+/* BOTTOM SLIDER */
+.weather-bottom{
+background:#f44336;
+color:white;
+overflow:hidden;
+padding:20px 0;
+}
+
+.weather-slider{
+display:flex;
+gap:40px;
+animation:slideWeather 15s linear infinite;
+}
+
+.weather-item{
+text-align:center;
+min-width:80px;
+}
+
+.weather-item i{
+font-size:28px;
+margin:10px 0;
+}
+
+/* SMOOTH CONTINUOUS SLIDE */
+
+@keyframes slideWeather{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+.online,.stats-info{
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.online-top{
+cursor:pointer;
+transition:0.3s;
+padding: 5px !important;
+border-bottom: 1px solid #ccc;
+}
+
+.content-area.active .online-top{
+    padding: 12px !important;
+}
+.online-top:hover{
+background:#f5f5f5;
+padding:5px;
+}
+.stats-info li{
+    padding: 10px !important;
+}
+.accordion-header button{
+    padding: 10px !important;
+    border-radius: 0 !important;
+}

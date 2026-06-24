@@ -1,0 +1,93 @@
+label{
+    width: 150px;
+    /* font-size: 14px; */
+}
+.label-width{
+width:150px;
+font-weight:600;
+}
+.form-check label{
+    padding-left: 5px !important;
+}
+.form-check{
+    padding: 5px !important;
+}
+.form-control.is-valid{
+border-color:#198754;
+padding-right:35px;
+}
+.form-control.border-warning{
+border-color:#ffc107;
+padding-right:35px;
+}
+
+.form-control.is-invalid{
+padding-right:35px;
+}
+/* form spacing */
+form {
+    padding: 20px;
+}
+
+/* label style */
+.col-form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+/* input style */
+.form-control {
+    height: 42px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-shadow: none;
+}
+
+/* focus effect */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
+/* input group icon */
+.input-group-text {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    color: #555;
+}
+
+/* validation */
+.is-valid {
+    border-color: #198754;
+}
+
+.is-invalid {
+    border-color: #dc3545;
+}
+
+/* help text */
+small {
+    font-size: 13px;
+}
+
+/* spacing between rows */
+.row.mb-3 {
+    align-items: center;
+}
+
+/* readonly field */
+input[readonly] {
+    background: #f5f5f5;
+}
+
+/* checkbox & radio alignment */
+.input-group-text input {
+    margin: 0;
+}
+.input-group-text{
+    padding: 5px !important;
+    border-radius: 0 !important;
+}
+.input-group input,span{
+    border-radius: 0 !important;
+}

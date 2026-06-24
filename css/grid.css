@@ -1,0 +1,35 @@
+.main-layout{
+    display:flex;
+    width:100%;
+}
+.grid-name{
+    padding: 10px !important;
+    font-size:1.7em;
+    font-weight: bold;
+    color: #ABABAB;
+}
+.grids .row {
+    padding: 10px !important;
+}
+.grids .table {
+    padding: 10px !important;
+}
+.grids input {
+    padding: 10px !important;
+    background-color: white;
+    border: 1px solid #ccc !important;
+    border-radius: 0 !important;
+}
+.content-area{
+    flex:1;
+    width:100%;
+    padding:20px;
+    transition: all 0.3s ease;
+}
+.content-area.active{
+    margin-left:50px;
+}
+.grids th,td{
+    font-size: 14px;
+    padding: 10px !important;
+}
